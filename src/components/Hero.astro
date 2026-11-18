@@ -5,8 +5,18 @@ const { t } = Astro.props;
 const h = t.hero;
 ---
 <section class="hero">
+  <img class="hero-watermark" src="/logo-mark.svg" width="640" height="640" alt="" aria-hidden="true" />
   <div class="hero-inner">
     <div class="hero-text">
+      <svg class="hero-mark" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Enable Abilities for MCP">
+        <rect x="1" y="1" width="62" height="62" rx="14" fill="#0D1421" stroke="#2A3A52" stroke-width="2"/>
+        <rect class="hm-track hm-on hm-1" x="11" y="12" width="42" height="12" rx="6"/>
+        <circle class="hm-knob hm-on hm-1" cx="47" cy="18" r="4"/>
+        <rect x="11" y="26" width="30" height="12" rx="6" fill="#26364E"/>
+        <circle cx="17" cy="32" r="4" fill="#7F90A6"/>
+        <rect class="hm-track hm-on hm-2" x="11" y="40" width="42" height="12" rx="6"/>
+        <circle class="hm-knob hm-on hm-2" cx="47" cy="46" r="4"/>
+      </svg>
       <p class="eyebrow">{h.eyebrow}</p>
       <h1>{h.h1}</h1>
       <p>{h.subhead}</p>
@@ -37,10 +47,27 @@ const h = t.hero;
 </section>
 
 <style>
-.hero{padding:5rem 0 4.5rem;background-image:radial-gradient(var(--border) 1px,transparent 1px);background-size:26px 26px}
-.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;max-width:1100px;margin:0 auto;padding:0 1.5rem}
+.hero{position:relative;overflow:hidden;padding:5rem 0 4.5rem;background-image:radial-gradient(var(--border) 1px,transparent 1px);background-size:26px 26px}
+/* Brand watermark: the full Panel E mark, large and faint, behind the terminal. Decorative only. */
+.hero-watermark{position:absolute;right:-120px;bottom:-170px;width:640px;height:640px;max-width:none;opacity:.07;pointer-events:none;user-select:none;z-index:0}
+:global(:root[data-theme="dark"]) .hero-watermark{opacity:.12}
+@media(prefers-color-scheme:dark){:global(:root:not([data-theme="light"])) .hero-watermark{opacity:.12}}
+@media(max-width:900px){.hero-watermark{display:none}}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;max-width:1100px;margin:0 auto;padding:0 1.5rem}
 .hero-text{display:flex;flex-direction:column;gap:1.1rem}
 h1{font-family:var(--mono);font-size:clamp(1.75rem,4vw,3rem);font-weight:700;line-height:1.12;text-wrap:balance;letter-spacing:-.025em;color:var(--ink)}
+/* Hero mark: the top and bottom switches turn on one after the other; the middle one stays off. */
+.hero-mark{width:64px;height:64px;display:block}
+.hm-track{fill:#06D6A0}
+.hm-knob{fill:#0D1421;transform-box:fill-box;transform-origin:center}
+@media(prefers-reduced-motion:no-preference){
+  .hm-track{animation:hm-track .45s ease-out both}
+  .hm-knob{animation:hm-knob .45s ease-out both}
+  .hm-2{animation-delay:.55s}
+  .hm-1{animation-delay:.25s}
+}
+@keyframes hm-track{from{fill:#26364E}to{fill:#06D6A0}}
+@keyframes hm-knob{from{transform:translateX(-30px);fill:#7F90A6}to{transform:translateX(0);fill:#0D1421}}
 .hero-text>p{font-size:1.025rem;color:var(--ink-2);max-width:46ch}
 .hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;padding-top:.25rem}
 
