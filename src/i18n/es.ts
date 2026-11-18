@@ -42,7 +42,7 @@ export const es = {
     },
   },
   stats: [
-    { num: '68K+',  label: 'Descargas totales' },
+    { num: '77K+',  label: 'Descargas totales' },
     { num: '6K+',   label: 'Sitios activos' },
     { num: '114+',  label: 'Abilities' },
     { num: '★ 5/5', label: '18 reseñas en wp.org', accent: true },
@@ -175,6 +175,11 @@ export const es = {
     link: 'Ver todas las reseñas en WordPress.org →',
     items: [
       {
+        name: 'theycallmephil',
+        title: 'Fantastic MCP extension with Chat GPT. Works Flawlessly',
+        text: "This plugin has been a lifesaver. I've already had it running on three websites, and the ability to engage with lookup and find details instantly without browser hijacking is incredible. I was able to sort through thousands of failed billing notices to reconcile collections for a membership course, build emails, identify subscription issues, and more. Thank you!",
+      },
+      {
         name: 'bebepale',
         title: 'The Best WordPress MCP Adapter',
         text: 'Exactly what was missing for the official WordPress MCP Adapter. No bloated paywalls, no unnecessary overhead, completely open source and rock solid. A must-have for developers managing WordPress via LLMs!',
@@ -218,7 +223,7 @@ export const es = {
   },
   cta: {
     h2: 'Gratis. Open source. Sin suscripción.',
-    p: '68.000+ descargas y 6.000+ sitios activos en WordPress.org.',
+    p: '77.000+ descargas y 6.000+ sitios activos en WordPress.org.',
     btn: 'Instalar desde WordPress.org →',
     meta: 'WordPress 6.9+ · PHP 8.0+ · GPLv2 or later',
   },
