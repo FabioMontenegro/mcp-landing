@@ -43,7 +43,7 @@ src/
   components/
     Nav.astro
     Hero.astro         # terminal mockup + dot-grid background
-    Stats.astro        # 15K+ downloads, 2K+ active sites, 5/5 stars
+    Stats.astro        # downloads, active sites, abilities, rating (from i18n)
     Compare.astro      # sin/con plugin table
     Compat.astro       # compatibility chips (WooCommerce, ACF, etc.)
     Categories.astro   # 15 ability categories with icons and counts
@@ -101,6 +101,10 @@ allowBuilds:
 ```
 
 **Do NOT** use the `pnpm` field in `package.json` for build script config — it's ignored in pnpm v10+.
+
+## Brand
+
+Load the `enable-abilities-brand` skill for any brand or visual work. The mark is **Panel E** (`public/logo-mark.svg`, same as `favicon.svg`): three toggle switches forming an E. The ⚡ emoji is retired as the brand mark. Use `--accent` (#06D6A0) for fills and buttons and `--accent-ink` for the accent as text or focus rings. Social cards render from `scripts/og/og-card.html`; WordPress.org banners from `scripts/og/wporg-banner.html`. Design system: https://claude.ai/artifact/5AYMyVGwdzJiujAKKmqQaz
 
 ## CSS / Theme
 

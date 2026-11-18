@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WordPress.org banner</title>
+<!--
+  WordPress.org banner for Enable Abilities for MCP.
+  Render at 1544x500 (banner-1544x500.png) and at 772x250 with ?size=small
+  (banner-772x250.png). Uses the brand tokens and the Panel E mark.
+-->
+<style>
+  :root{
+    --ink:#0D1421; --paper:#0B1120; --surface:#111D2E; --line:#22324A;
+    --text:#DDE4F0; --text-2:#96A8BE; --fog:#7F90A6;
+    --accent:#06D6A0; --off:#26364E;
+    --read:#5EE0B5; --write:#F5B454; --destr:#FF8A80;
+    --mono:ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,monospace;
+    --sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1544px;height:500px;overflow:hidden}
+  body{background:var(--paper);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(rgba(255,255,255,.06) 1.2px,transparent 1.2px);background-size:26px 26px}
+  .stage{width:1544px;height:500px;display:grid;grid-template-columns:1fr 600px;align-items:center;gap:56px;padding:0 96px}
+  .brand{display:flex;flex-direction:column;gap:26px}
+  .row{display:flex;align-items:center;gap:30px}
+  .row img{width:132px;height:132px}
+  .wm{font-family:var(--mono);font-weight:800;font-size:64px;line-height:1.02;letter-spacing:-.01em}
+  .wm small{display:block;font-size:34px;font-weight:600;color:var(--fog);letter-spacing:0;margin-top:6px}
+  .tag{font-size:31px;line-height:1.3;color:var(--text-2);max-width:620px}
+  .tag b{color:var(--text);font-weight:700}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:14px 0;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+  .item{display:flex;align-items:center;gap:20px;padding:17px 30px}
+  .item + .item{border-top:1px solid var(--line)}
+  .name{font-family:var(--mono);font-size:24px;font-weight:600;flex:1;min-width:0;white-space:nowrap}
+  .pill{font-family:var(--mono);font-size:17px;font-weight:700;padding:5px 13px;border-radius:999px;border:1.5px solid}
+  .pill.r{color:var(--read);border-color:rgba(94,224,181,.45);background:rgba(94,224,181,.10)}
+  .pill.w{color:var(--write);border-color:rgba(245,180,84,.45);background:rgba(245,180,84,.10)}
+  .pill.d{color:var(--destr);border-color:rgba(255,138,128,.45);background:rgba(255,138,128,.10)}
+  .sw{width:62px;height:34px;border-radius:999px;position:relative;flex-shrink:0;background:var(--accent)}
+  .sw::after{content:"";position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;background:var(--ink)}
+  .sw.off{background:var(--off)}
+  .sw.off::after{right:auto;left:6px;background:var(--fog)}
+  .item.is-off .name{color:var(--fog)}
+  /* small size: same layout scaled down */
+  .small html,.small body{}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="brand">
+    <div class="row">
+      <img src="../../public/logo-mark.svg" alt="">
+      <div class="wm">Enable Abilities<small>for MCP</small></div>
+    </div>
+    <p class="tag">Your AI works inside WordPress. <b>You decide what it can do</b>, one ability at a time.</p>
+  </div>
+  <div class="panel" aria-label="Abilities">
+    <div class="item"><span class="name">create-post</span><span class="pill w">write</span><span class="sw"></span></div>
+    <div class="item"><span class="name">get-pages</span><span class="pill r">read</span><span class="sw"></span></div>
+    <div class="item"><span class="name">wc-update-product</span><span class="pill w">write</span><span class="sw"></span></div>
+    <div class="item is-off"><span class="name">delete-post</span><span class="pill d">destructive</span><span class="sw off"></span></div>
+  </div>
+</div>
+<script>
+  // ?size=small renders the 772x250 banner by scaling the full layout to half.
+  if (new URLSearchParams(location.search).get('size') === 'small') {
+    document.documentElement.style.cssText = 'width:772px;height:250px;overflow:hidden';
+    document.body.style.cssText = 'width:772px;height:250px;overflow:hidden;background-size:13px 13px';
+    const s = document.querySelector('.stage');
+    s.style.transform = 'scale(.5)'; s.style.transformOrigin = '0 0';
+  }
+</script>
+</body>
+</html>

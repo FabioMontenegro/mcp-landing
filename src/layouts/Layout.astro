@@ -14,7 +14,7 @@ const origin = 'https://mcp.fabiomontenegro.com';
 const enUrl = `${origin}/${path}`;
 const esUrl = `${origin}/es/${path}`;
 const pageUrl = t.lang === 'es' ? esUrl : enUrl;
-const ogImage = `${origin}/og-${t.lang === 'es' ? 'es' : 'en'}-v4.png`;
+const ogImage = `${origin}/og-${t.lang === 'es' ? 'es' : 'en'}-v5.png`;
 const ogAlt = t.lang === 'es'
   ? 'Un plugin para gobernarlos a todos: Enable Abilities for MCP conecta las abilities de WordPress, Elementor, Bricks y Fluent Forms con Claude, ChatGPT y Cursor.'
   : 'One plugin to rule them all: Enable Abilities for MCP connects abilities from WordPress, Elementor, Bricks and Fluent Forms to Claude, ChatGPT and Cursor.';
@@ -96,9 +96,10 @@ const softwareLd = path === '' ? {
   --accent:     #06D6A0;
   --accent-dim: rgba(6,214,160,.13);
   --accent-h:   #04B589;
+  --accent-ink: #047A5C; /* accent as text or focus ring: 4.9:1 on paper */
   --ink:        #0D1421;
   --ink-2:      #3C4F64;
-  --fog:        #8A97AA;
+  --fog:        #5F6F84;
   --paper:      #F4F6FA;
   --surface:    #FFFFFF;
   --border:     rgba(13,20,33,.09);
@@ -112,7 +113,7 @@ const softwareLd = path === '' ? {
   --t-destr-fg:#B42318; --t-destr-bg:rgba(220,38,38,.09); --t-destr-bd:rgba(180,35,24,.30);
 }
 @media(prefers-color-scheme:dark){:root{
-  --ink:#DDE4F0; --ink-2:#96A8BE; --fog:#59697D;
+  --ink:#DDE4F0; --ink-2:#96A8BE; --fog:#7F90A6; --accent-ink:#06D6A0;
   --paper:#0B1120; --surface:#111D2E; --border:rgba(255,255,255,.07);
   --sh:0 1px 4px rgba(0,0,0,.3),0 4px 16px rgba(0,0,0,.25);
   --t-read-fg:#5EE0B5;  --t-read-bg:rgba(94,224,181,.10);  --t-read-bd:rgba(94,224,181,.28);
@@ -120,7 +121,7 @@ const softwareLd = path === '' ? {
   --t-destr-fg:#FF8A80; --t-destr-bg:rgba(255,138,128,.10); --t-destr-bd:rgba(255,138,128,.30);
 }}
 :root[data-theme="dark"]{
-  --ink:#DDE4F0; --ink-2:#96A8BE; --fog:#59697D;
+  --ink:#DDE4F0; --ink-2:#96A8BE; --fog:#7F90A6; --accent-ink:#06D6A0;
   --paper:#0B1120; --surface:#111D2E; --border:rgba(255,255,255,.07);
   --sh:0 1px 4px rgba(0,0,0,.3),0 4px 16px rgba(0,0,0,.25);
   --t-read-fg:#5EE0B5;  --t-read-bg:rgba(94,224,181,.10);  --t-read-bd:rgba(94,224,181,.28);
@@ -128,7 +129,7 @@ const softwareLd = path === '' ? {
   --t-destr-fg:#FF8A80; --t-destr-bg:rgba(255,138,128,.10); --t-destr-bd:rgba(255,138,128,.30);
 }
 :root[data-theme="light"]{
-  --ink:#0D1421; --ink-2:#3C4F64; --fog:#8A97AA;
+  --ink:#0D1421; --ink-2:#3C4F64; --fog:#5F6F84; --accent-ink:#047A5C;
   --paper:#F4F6FA; --surface:#FFFFFF; --border:rgba(13,20,33,.09);
   --sh:0 1px 4px rgba(13,20,33,.07),0 4px 16px rgba(13,20,33,.05);
   --t-read-fg:#0B6B4E;  --t-read-bg:rgba(11,107,78,.10);  --t-read-bd:rgba(11,107,78,.28);
@@ -145,7 +146,7 @@ ul{list-style:none}
 
 /* ── Helpers ────────────────────────────── */
 .wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem}
-.eyebrow{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.eyebrow{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent-ink)}
 .sec-head{margin-bottom:2.75rem}
 .sec-head h2{font-size:clamp(1.5rem,3vw,2.25rem);font-weight:700;line-height:1.2;text-wrap:balance;margin:.5rem 0 .6rem}
 .sec-head p{font-size:1rem;color:var(--ink-2);max-width:52ch}

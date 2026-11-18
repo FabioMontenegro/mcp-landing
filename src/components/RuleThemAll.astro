@@ -29,7 +29,7 @@ const r = t.ruleAll;
       </ul>
       <div class="rule-arrow" aria-hidden="true"></div>
       <div class="rule-hub" aria-hidden="true">
-        <span class="rule-hub-icon">⚡</span>
+        <img class="rule-hub-icon" src="/logo-mark.svg" width="28" height="28" alt="" />
         <span class="rule-hub-name">Enable Abilities for MCP</span>
         <span class="rule-hub-sub">{r.hubSub}</span>
       </div>
@@ -53,7 +53,7 @@ const r = t.ruleAll;
 .rule-verse span:first-child{color:var(--ink);font-weight:600}
 .rule-points{display:flex;flex-direction:column;gap:.45rem}
 .rule-points li{font-size:.9rem;color:var(--ink-2);display:flex;gap:.55rem}
-.rule-points li::before{content:'→';color:var(--accent);font-family:var(--mono);flex-shrink:0}
+.rule-points li::before{content:'→';color:var(--accent-ink);font-family:var(--mono);flex-shrink:0}
 
 .rule-diagram{display:flex;flex-direction:column;align-items:center;gap:.6rem;padding:1.75rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg)}
 .rule-sources,.rule-clients{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem}
@@ -64,7 +64,7 @@ const r = t.ruleAll;
 .rule-arrow{width:1px;height:26px;background:linear-gradient(var(--border),var(--accent));position:relative}
 .rule-arrow::after{content:'';position:absolute;bottom:-3px;left:-4px;border:4.5px solid transparent;border-top-color:var(--accent)}
 .rule-hub{display:flex;flex-direction:column;align-items:center;gap:.15rem;padding:1rem 1.5rem;border:1.5px solid var(--accent);border-radius:var(--r-lg);box-shadow:0 0 0 5px var(--accent-dim);background:var(--paper);text-align:center}
-.rule-hub-icon{color:var(--accent);font-size:1.1rem}
+.rule-hub-icon{display:block;width:28px;height:28px;margin-bottom:.2rem}
 .rule-hub-name{font-family:var(--mono);font-size:.82rem;font-weight:700}
 .rule-hub-sub{font-size:.72rem;color:var(--fog)}
 
