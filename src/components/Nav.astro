@@ -6,7 +6,7 @@ const isEn = t.lang === 'en';
 ---
 <nav>
   <div class="nav-inner">
-    <a href={isEn ? '/' : '/es/'} class="nav-logo"><img class="sp" src="/logo-mark.svg" width="22" height="22" alt="" /> {t.nav.logo}</a>
+    <a href={isEn ? '/' : '/es/'} class="nav-logo"><img class="sp" src="/logo-mark.svg" width="22" height="22" alt="" /> <span class="nav-wm">{t.nav.logo}</span></a>
     <div class="nav-links">
       {t.nav.links.map(l => (
         <a href={l.href} target={l.external ? '_blank' : undefined} rel={l.external ? 'noopener noreferrer' : undefined}>
@@ -39,4 +39,6 @@ nav{position:sticky;top:0;z-index:200;background:var(--paper);border-bottom:1px 
 .lang-opt.active{background:var(--accent);color:#0D1421;box-shadow:0 0 10px rgba(6,214,160,.35)}
 .lang-opt.active:hover{background:var(--accent-h);color:#0D1421}
 .nav-cta{white-space:nowrap}
+/* Phones: the mark alone keeps the nav within the screen width. */
+@media(max-width:480px){.nav-wm{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.sp{width:28px;height:28px}}
 </style>
