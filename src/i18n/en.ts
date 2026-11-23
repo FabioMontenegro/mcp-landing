@@ -44,8 +44,8 @@ export const en: LandingT = {
     },
   },
   stats: [
-    { num: '77K+',  label: 'Total downloads' },
-    { num: '6K+',   label: 'Active sites' },
+    { num: '82K+',  label: 'Total downloads' },
+    { num: '7K+',   label: 'Active sites' },
     { num: '114+',  label: 'Abilities' },
     { num: '★ 5/5', label: '18 reviews on wp.org', accent: true },
   ],
@@ -225,7 +225,7 @@ export const en: LandingT = {
   },
   cta: {
     h2: 'Free. Open source. No subscription.',
-    p: '77,000+ downloads and 6,000+ active sites on WordPress.org.',
+    p: '82,000+ downloads and 7,000+ active sites on WordPress.org.',
     btn: 'Install from WordPress.org →',
     meta: 'WordPress 6.9+ · PHP 8.0+ · GPLv2 or later',
   },
