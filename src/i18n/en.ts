@@ -47,7 +47,7 @@ export const en: LandingT = {
     { num: '82K+',  label: 'Total downloads' },
     { num: '7K+',   label: 'Active sites' },
     { num: '114+',  label: 'Abilities' },
-    { num: '★ 5/5', label: '18 reviews on wp.org', accent: true },
+    { num: '★ 5/5', label: '19 reviews on wp.org', accent: true },
   ],
   compare: {
     eyebrow: 'The problem',
@@ -173,13 +173,18 @@ export const en: LandingT = {
   },
   reviews: {
     eyebrow: 'Loved on WordPress.org',
-    h2: '18 reviews. All 5 stars.',
+    h2: '19 reviews. All 5 stars.',
     link: 'Read all reviews on WordPress.org →',
     items: [
       {
         name: 'theycallmephil',
         title: 'Fantastic MCP extension with Chat GPT. Works Flawlessly',
         text: "This plugin has been a lifesaver. I've already had it running on three websites, and the ability to engage with lookup and find details instantly without browser hijacking is incredible. I was able to sort through thousands of failed billing notices to reconcile collections for a membership course, build emails, identify subscription issues, and more. Thank you!",
+      },
+      {
+        name: 'adam2354',
+        title: 'Making my life quite a bit easier',
+        text: "Now that it's up and running, Claude is helping a massive amount – doing all of the iteration, thinking, back and forth locally and then when we're ready for final human work, Claude pushes up to WP, where I make my direct edits. Makes updates a breeze, assessment of pages easy, etc.",
       },
       {
         name: 'bebepale',
@@ -215,11 +220,6 @@ export const en: LandingT = {
         name: 'csmisi',
         title: 'MCP is a must',
         text: 'For me this is my favorite MCP adapter, and I do not know why I haven\'t used it earlier, as it saves me a ton of work. Best in class',
-      },
-      {
-        name: 'eyeidea',
-        title: 'great tool, working well so far',
-        text: 'Like most we are using with Claude, integration and execution are working well.',
       },
     ],
   },
