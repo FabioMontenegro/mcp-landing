@@ -1,0 +1,103 @@
+---
+import type { LandingT } from '../i18n/es';
+interface Props { t: LandingT }
+const { t } = Astro.props;
+const v = t.videos;
+
+// One VideoObject per tutorial so search engines can show them as video results.
+const videoLd = v.items.map(i => ({
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: i.name,
+  description: i.desc,
+  inLanguage: t.lang,
+  thumbnailUrl: `https://i.ytimg.com/vi/${i.id}/maxresdefault.jpg`,
+  uploadDate: i.uploaded,
+  duration: i.iso,
+  embedUrl: `https://www.youtube-nocookie.com/embed/${i.id}`,
+  contentUrl: `https://www.youtube.com/watch?v=${i.id}`,
+}));
+---
+<section class="videos" id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">{v.eyebrow}</p>
+      <h2>{v.h2}</h2>
+      <p>{v.p}</p>
+    </div>
+    <div class="video-grid">
+      {v.items.map(i => (
+        <figure class="video">
+          {/* Facade: only the thumbnail loads; the YouTube player loads on click. */}
+          <button
+            type="button"
+            class="yt"
+            data-id={i.id}
+            data-title={i.name}
+            aria-label={v.play.replace('{title}', i.title)}
+          >
+            <img
+              src={`https://i.ytimg.com/vi/${i.id}/maxresdefault.jpg`}
+              alt=""
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="yt-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            </span>
+            <span class="yt-dur">{i.duration}</span>
+          </button>
+          <figcaption>
+            <h3>{i.title}</h3>
+            <p>{i.desc}</p>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <div class="videos-footer">
+      <a href={v.moreHref} target="_blank" rel="noopener noreferrer">{v.more}</a>
+    </div>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(videoLd)} />
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.yt').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.id}?autoplay=1&rel=0`;
+      iframe.title = btn.dataset.title ?? '';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.allowFullscreen = true;
+      iframe.className = 'yt-frame';
+      btn.replaceWith(iframe);
+      iframe.focus();
+    });
+  });
+</script>
+
+<style>
+.videos{padding:5rem 0;background:var(--paper)}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.video{margin:0}
+.yt,.video :global(.yt-frame){position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;background:#0B1120;box-shadow:var(--sh)}
+.yt{padding:0;cursor:pointer}
+.yt img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.yt-play{position:absolute;left:72%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--accent);color:#0D1421;display:grid;place-items:center;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:transform .2s ease}
+.yt-play svg{margin-left:3px}
+.yt-dur{position:absolute;right:.6rem;top:.6rem;font-family:var(--mono);font-size:.72rem;font-weight:600;color:#fff;background:rgba(11,17,32,.82);padding:.15rem .45rem;border-radius:4px}
+.yt:hover img{transform:scale(1.03)}
+.yt:hover .yt-play{transform:scale(1.08)}
+.yt:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px}
+.video :global(.yt-frame){height:auto}
+figcaption{margin-top:1rem}
+figcaption h3{font-size:1rem;font-weight:600;margin-bottom:.3rem}
+figcaption p{font-size:.88rem;color:var(--ink-2)}
+.videos-footer{margin-top:2.5rem;text-align:center}
+.videos-footer a{font-size:.88rem;font-weight:600;color:var(--accent-ink);text-decoration:none}
+.videos-footer a:hover{opacity:.75}
+@media (max-width:760px){.video-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.yt img,.yt-play{transition:none}}
+</style>
