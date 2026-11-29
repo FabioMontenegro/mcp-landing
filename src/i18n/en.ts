@@ -45,10 +45,10 @@ export const en: LandingT = {
     },
   },
   stats: [
-    { num: '82K+',  label: 'Total downloads' },
+    { num: '84K+',  label: 'Total downloads' },
     { num: '7K+',   label: 'Active sites' },
     { num: '114+',  label: 'Abilities' },
-    { num: '★ 5/5', label: '19 reviews on wp.org', accent: true },
+    { num: '★ 5/5', label: '20 reviews on wp.org', accent: true },
   ],
   compare: {
     eyebrow: 'The problem',
@@ -202,7 +202,7 @@ export const en: LandingT = {
   },
   reviews: {
     eyebrow: 'Loved on WordPress.org',
-    h2: '19 reviews. All 5 stars.',
+    h2: '20 reviews. All 5 stars.',
     link: 'Read all reviews on WordPress.org →',
     items: [
       {
@@ -254,7 +254,7 @@ export const en: LandingT = {
   },
   cta: {
     h2: 'Free. Open source. No subscription.',
-    p: '82,000+ downloads and 7,000+ active sites on WordPress.org.',
+    p: '84,000+ downloads and 7,000+ active sites on WordPress.org.',
     btn: 'Install from WordPress.org →',
     meta: 'WordPress 6.9+ · PHP 8.0+ · GPLv2 or later',
   },
