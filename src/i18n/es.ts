@@ -43,10 +43,10 @@ export const es = {
     },
   },
   stats: [
-    { num: '84K+',  label: 'Descargas totales' },
+    { num: '86K+',  label: 'Descargas totales' },
     { num: '7K+',   label: 'Sitios activos' },
     { num: '114+',  label: 'Abilities' },
-    { num: '★ 5/5', label: '20 reseñas en wp.org', accent: true },
+    { num: '★ 5/5', label: '22 reseñas en wp.org', accent: true },
   ],
   compare: {
     eyebrow: 'El problema',
@@ -83,7 +83,7 @@ export const es = {
   categories: {
     eyebrow: '{abilities} abilities en {sections} secciones',
     h2: 'Cada área de tu WordPress, cubierta.',
-    desc: 'Desde crear posts hasta gestionar cursos o consultar el análisis SEO. Las abilities de lectura se habilitan automáticamente al instalar. Las de escritura son opt-in desde el admin.',
+    desc: 'Desde crear posts hasta gestionar cursos o consultar el análisis SEO. Las abilities de lectura se habilitan automáticamente al instalar. Las de escritura son opt-in desde el admin. Las respuestas a comentarios, las aprobaciones y los cambios de estado de pedidos esperan tu confirmación en wp-admin.',
     countLabel: '{n} abilities',
     countLabelOne: '{n} ability',
     requires: 'Requiere {x}',
@@ -200,9 +200,14 @@ export const es = {
   },
   reviews: {
     eyebrow: 'Amado en WordPress.org',
-    h2: '20 reseñas. Todas de 5 estrellas.',
+    h2: '22 reseñas. Todas de 5 estrellas.',
     link: 'Ver todas las reseñas en WordPress.org →',
     items: [
+      {
+        name: 'synergysystems21',
+        title: 'Reliable and Updated Frequently',
+        text: 'This MCP server is very good. Reliable and frequently updated. Fine grained controls available.',
+      },
       {
         name: 'theycallmephil',
         title: 'Fantastic MCP extension with Chat GPT. Works Flawlessly',
@@ -222,11 +227,6 @@ export const es = {
         name: 'redsoulwarrior',
         title: 'Great plugin to empower your MCP tools',
         text: 'The missing link to superpower your AI tool of choice. After installation Claude Code and Cursor can make changes to your website directly.',
-      },
-      {
-        name: 'MeridianCS',
-        title: 'Just Perfect',
-        text: 'It works perfect. A quick setup and connected to Claude Pro with a long list of abilities you can access.',
       },
       {
         name: 'Luis Arreaza',
@@ -252,7 +252,7 @@ export const es = {
   },
   cta: {
     h2: 'Gratis. Open source. Sin suscripción.',
-    p: '84.000+ descargas y 7.000+ sitios activos en WordPress.org.',
+    p: '86.000+ descargas y 7.000+ sitios activos en WordPress.org.',
     btn: 'Instalar desde WordPress.org →',
     meta: 'WordPress 6.9+ · PHP 8.0+ · GPLv2 or later',
   },

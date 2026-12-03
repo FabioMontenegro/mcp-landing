@@ -32,13 +32,13 @@
     "abilities": [
       { "key": "ewpa/create-post", "label": "Create Post", "type": "write", "description": "Create a post with title, content, categories, tags, featured image, and custom fields written in the same call." },
       { "key": "ewpa/update-post", "label": "Update Post", "type": "write", "description": "Modify an existing post, updating only the fields you provide." },
-      { "key": "ewpa/delete-post", "label": "Delete Post", "type": "destructive", "description": "Send a post to the trash or permanently delete it." },
+      { "key": "ewpa/delete-post", "label": "Delete Post", "type": "destructive", "description": "Move a post to the trash. Never deletes permanently." },
       { "key": "ewpa/create-category", "label": "Create Category", "type": "write", "description": "Create a category with name, slug, description, and parent." },
       { "key": "ewpa/create-tag", "label": "Create Tag", "type": "write", "description": "Create a tag with name, slug, and description." },
       { "key": "ewpa/create-page", "label": "Create Page", "type": "write", "description": "Create a page with title, content, status, and parent page." },
-      { "key": "ewpa/moderate-comment", "label": "Moderate Comment", "type": "write", "description": "Change a comment's status to approved, held, spam, or trash." },
-      { "key": "ewpa/reply-comment", "label": "Reply to Comment", "type": "write", "description": "Reply to an existing comment as the authenticated user." },
-      { "key": "ewpa/update-comment", "label": "Update Comment", "type": "write", "description": "Update the content, author name, email, or linked user of a comment." },
+      { "key": "ewpa/moderate-comment", "label": "Moderate Comment", "type": "write", "description": "Hold, spam, or trash a comment right away. Approving one waits for your confirmation in wp-admin." },
+      { "key": "ewpa/reply-comment", "label": "Reply to Comment", "type": "write", "description": "Propose a reply as the authenticated user. It is published once you approve it in wp-admin." },
+      { "key": "ewpa/update-comment", "label": "Update Comment", "type": "write", "description": "Propose changes to a comment's content, author name, email, or linked user. They apply once you approve them in wp-admin." },
       { "key": "ewpa/upload-image", "label": "Upload Image from URL", "type": "write", "description": "Download an image from a URL into the media library and return its attachment ID." },
       { "key": "ewpa/create-upload-link", "label": "Create Upload Link", "type": "write", "description": "Get an image from the user's computer into the media library through a single-use link, without the file passing through the conversation." },
       { "key": "ewpa/get-upload-status", "label": "Get Upload Status", "type": "read", "description": "Check whether the file for an upload link has arrived and get its attachment ID and URL." },
@@ -142,7 +142,7 @@
       { "key": "ewpa/wc-update-product", "label": "Update Product", "type": "write", "description": "Update a product's price, sale price, stock quantity, status, or description." },
       { "key": "ewpa/wc-get-orders", "label": "Get Orders", "type": "read", "description": "List orders with customer, total, status, and date, filterable by status. HPOS-compatible." },
       { "key": "ewpa/wc-get-order", "label": "Get Single Order", "type": "read", "description": "Get full order detail: line items, billing and shipping, totals, status history, and notes." },
-      { "key": "ewpa/wc-update-order-status", "label": "Update Order Status", "type": "write", "description": "Change an order's status, for example processing to completed, with an optional note." },
+      { "key": "ewpa/wc-update-order-status", "label": "Update Order Status", "type": "write", "description": "Ask for an order status change, for example processing to completed, with an optional note. Someone who can edit the order confirms it in wp-admin." },
       { "key": "ewpa/wc-get-customers", "label": "Get Customers", "type": "read", "description": "List customers with email, name, total spent, and order count. Searchable by email or name." }
     ]
   },
@@ -167,7 +167,7 @@
       { "key": "ewpa/get-cpt-item", "label": "Get Single CPT Item", "type": "read", "description": "Get a CPT item by ID with content, meta data, taxonomies, and featured image." },
       { "key": "ewpa/create-cpt-item", "label": "Create CPT Item", "type": "write", "description": "Create an item in any custom post type with title, content, status, taxonomies, and image." },
       { "key": "ewpa/update-cpt-item", "label": "Update CPT Item", "type": "write", "description": "Update a CPT item, changing only the fields you provide." },
-      { "key": "ewpa/delete-cpt-item", "label": "Delete CPT Item", "type": "destructive", "description": "Send a CPT item to the trash or permanently delete it." },
+      { "key": "ewpa/delete-cpt-item", "label": "Delete CPT Item", "type": "destructive", "description": "Move a CPT item to the trash. Never deletes permanently." },
       { "key": "ewpa/get-cpt-taxonomies", "label": "Get CPT Taxonomies", "type": "read", "description": "List a custom post type's taxonomies and their terms." },
       { "key": "ewpa/assign-cpt-terms", "label": "Assign Terms to CPT Item", "type": "write", "description": "Assign taxonomy terms to a CPT item, adding to or replacing existing terms." },
       { "key": "ewpa/get-term-meta", "label": "Get Term Meta", "type": "read", "description": "Read one term meta field by exact key, or all meta for a term." },
@@ -192,7 +192,7 @@
     "abilities": [
       { "key": "ewpa/je-list-queries", "label": "List Queries", "type": "read", "description": "List all Query Builder queries with ID, name, and query type." },
       { "key": "ewpa/je-get-query", "label": "Get Query", "type": "read", "description": "Get the full settings of one Query Builder query by ID." },
-      { "key": "ewpa/je-update-query", "label": "Update Query", "type": "destructive", "description": "Update an existing query's name, type, or arguments. Off by default." }
+      { "key": "ewpa/je-update-query", "label": "Update Query", "type": "destructive", "description": "Update an existing query's name, type, or arguments. SQL queries cannot be changed. Off by default." }
     ]
   },
   {
