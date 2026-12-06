@@ -43,10 +43,10 @@ export const es = {
     },
   },
   stats: [
-    { num: '86K+',  label: 'Descargas totales' },
-    { num: '7K+',   label: 'Sitios activos' },
+    { num: '92K+',  label: 'Descargas totales' },
+    { num: '8K+',   label: 'Sitios activos' },
     { num: '114+',  label: 'Abilities' },
-    { num: '★ 5/5', label: '22 reseñas en wp.org', accent: true },
+    { num: '★ 5/5', label: '24 reseñas en wp.org', accent: true },
   ],
   compare: {
     eyebrow: 'El problema',
@@ -200,7 +200,7 @@ export const es = {
   },
   reviews: {
     eyebrow: 'Amado en WordPress.org',
-    h2: '22 reseñas. Todas de 5 estrellas.',
+    h2: '24 reseñas. Todas de 5 estrellas.',
     link: 'Ver todas las reseñas en WordPress.org →',
     items: [
       {
@@ -252,7 +252,7 @@ export const es = {
   },
   cta: {
     h2: 'Gratis. Open source. Sin suscripción.',
-    p: '86.000+ descargas y 7.000+ sitios activos en WordPress.org.',
+    p: '92.000+ descargas y 8.000+ sitios activos en WordPress.org.',
     btn: 'Instalar desde WordPress.org →',
     meta: 'WordPress 6.9+ · PHP 8.0+ · GPLv2 or later',
   },
