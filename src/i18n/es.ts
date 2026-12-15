@@ -13,6 +13,7 @@ export const es = {
       { label: 'Videos', href: '/es/#videos' },
       { label: 'Casos de uso', href: '/es/#cases' },
       { label: 'WordPress.org', href: 'https://wordpress.org/plugins/enable-abilities-for-mcp/', external: true },
+      { label: 'GitHub', href: 'https://github.com/FabioMontenegro/enable-abilities-for-mcp', external: true },
     ],
     cta: 'Instalar gratis',
   },
@@ -22,6 +23,7 @@ export const es = {
     subhead: '114 abilities para que Claude, Copilot, Cursor o cualquier cliente MCP lea y escriba en tu sitio directamente — sin APIs externas, sin copypaste.',
     cta1: 'Instalar gratis en WordPress.org',
     cta2: 'Ver todas las abilities →',
+    oss: { text: 'Gratis y open source (GPLv2).', link: 'Ver el código en GitHub' },
     terminal: {
       title: 'mcp · altovoltage.local',
       lines: [

@@ -24,6 +24,7 @@ const h = t.hero;
         <a href="https://wordpress.org/plugins/enable-abilities-for-mcp/" class="btn btn-primary">{h.cta1}</a>
         <a href="#abilities" class="btn btn-ghost">{h.cta2}</a>
       </div>
+      <p class="hero-oss">{h.oss.text} <a href="https://github.com/FabioMontenegro/enable-abilities-for-mcp" target="_blank" rel="noopener noreferrer">{h.oss.link}</a></p>
     </div>
 
     <div class="terminal" aria-hidden="true">
@@ -70,6 +71,8 @@ h1{font-family:var(--mono);font-size:clamp(1.75rem,4vw,3rem);font-weight:700;lin
 @keyframes hm-knob{from{transform:translateX(-30px);fill:#7F90A6}to{transform:translateX(0);fill:#0D1421}}
 .hero-text>p{font-size:1.025rem;color:var(--ink-2);max-width:46ch}
 .hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;padding-top:.25rem}
+.hero-oss{font-size:.875rem;color:var(--fog)}
+.hero-oss a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 .terminal{background:#09111F;border-radius:var(--r-lg);overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.06);font-family:var(--mono);font-size:.78rem}
 .tbar{display:flex;align-items:center;gap:.45rem;padding:.7rem 1rem;background:#162032;border-bottom:1px solid rgba(255,255,255,.05)}
