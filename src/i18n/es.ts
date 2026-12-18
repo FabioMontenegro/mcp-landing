@@ -45,10 +45,10 @@ export const es = {
     },
   },
   stats: [
-    { num: '95K+',  label: 'Descargas totales' },
-    { num: '8K+',   label: 'Sitios activos' },
+    { num: '104K+',  label: 'Descargas totales' },
+    { num: '9K+',   label: 'Sitios activos' },
     { num: '114+',  label: 'Abilities' },
-    { num: '★ 5/5', label: '26 reseñas en wp.org', accent: true },
+    { num: '★ 5/5', label: '27 reseñas en wp.org', accent: true },
   ],
   compare: {
     eyebrow: 'El problema',
@@ -202,13 +202,13 @@ export const es = {
   },
   reviews: {
     eyebrow: 'Amado en WordPress.org',
-    h2: '26 reseñas. Todas de 5 estrellas.',
+    h2: '27 reseñas. Todas de 5 estrellas.',
     link: 'Ver todas las reseñas en WordPress.org →',
     items: [
       {
-        name: 'synergysystems21',
-        title: 'Reliable and Updated Frequently',
-        text: 'This MCP server is very good. Reliable and frequently updated. Fine grained controls available.',
+        name: 'desolatemetropolis',
+        title: 'Excellent',
+        text: 'Using AI for SEO, identifying typos or grammar issues, helping ensure consistent site structure, migrating data from an old site, adding alt text for images is a major help. I did probably 6 months of work in a day. The connector works excellent. No issues and good ability to restrict access.',
       },
       {
         name: 'theycallmephil',
@@ -254,7 +254,7 @@ export const es = {
   },
   cta: {
     h2: 'Gratis. Open source. Sin suscripción.',
-    p: '95.000+ descargas y 8.000+ sitios activos en WordPress.org.',
+    p: '104.000+ descargas y 9.000+ sitios activos en WordPress.org.',
     btn: 'Instalar desde WordPress.org →',
     meta: 'WordPress 6.9+ · PHP 8.0+ · GPLv2 or later',
   },
